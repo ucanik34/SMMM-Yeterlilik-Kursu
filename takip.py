@@ -98,8 +98,6 @@ def main() -> None:
     if errors and not state:
         raise RuntimeError("Hiçbir sayfaya erişilemedi: " + " | ".join(errors))
 
-send_telegram("🧪 Deneme mesajı: @Sinavkursbot Telegram bağlantısı çalışıyor!")
-
 if __name__ == "__main__":
     main()
 
